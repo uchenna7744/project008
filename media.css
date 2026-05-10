@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+@media screen and (max-width:850px){
+    nav ul{
+        gap: 20px;
+    }
+    .buger{
+        max-width: 200px;
+        height: 200px;
+    }
+}
+@media screen and (max-width:730px){
+    nav ul li{
+        font-size: 12px;
+    }
+    .big-bug{
+        font-size: 12px;
+    }
+}
+@media screen and (max-width:650px){
+    nav ul, .offer{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .hero-cort p{
+        font-size: 14px;
+        width: 350px;
+    }
+    .bugs{
+        flex-wrap: wrap;
+    }
+    .buger{
+        max-width: 140px;
+        height: 140px;
+    }
+}
+@media screen and (max-width:540px){
+    .second-first{
+        flex-wrap: wrap;
+    }
+    .bug-container{
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+    .big-bug{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+}
+@media screen and (max-width:450px){
+    .hero-cort p{
+        width: 300px;
+    }
+}
+@media screen and (max-width:350px){
+    .hero-cort p{
+        width: 250px;
+    }
+}
